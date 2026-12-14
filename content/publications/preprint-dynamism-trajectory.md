@@ -8,7 +8,8 @@ year: 2026
 status: preprint
 isFirstAuthor: false
 featuredImage: /images/dynamism.png
-links: {}
+links:
+  arxiv: https://arxiv.org/abs/2612.13884
 emoji: "🚁"
 ---
 
