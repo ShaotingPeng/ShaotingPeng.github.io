@@ -2,10 +2,10 @@
 id: preprint-dynamism-trajectory
 title: "Dynamism of a Trajectory: Encoding Coarse Intent into the Source of Flow-Matching Policies"
 authors: [Denis Liu, Johnathan Tucker, Hang Liu, Shaoting Peng, Javier Yu, Yu Zeng, Rowan McAllister, Mac Schwager, Katherine Driggs-Campbell]
-venue: Preprint
-venueType: preprint
-year: 2026
-status: preprint
+venue: ICLR
+venueType: conference
+year: 2027
+status: accepted
 isFirstAuthor: false
 featuredImage: /images/dynamism.png
 links:
