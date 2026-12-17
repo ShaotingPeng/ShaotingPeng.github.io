@@ -1,5 +1,18 @@
 [
   {
+    "type": "publication",
+    "badge": "Publication",
+    "icon": "FaFileAlt",
+    "iconColor": "blue.400",
+    "title": "Paper accepted to ICLR 2027",
+    "description": "\"Dynamism of a Trajectory: Encoding Coarse Intent into the Source of Flow-Matching Policies\" accepted to ICLR 2027.",
+    "date": "Dec 2026",
+    "sortDate": "2026-12-01",
+    "links": [
+      { "text": "Arxiv", "url": "https://arxiv.org/abs/2612.13884", "icon": "FaFileAlt" }
+    ]
+  },
+  {
     "type": "award",
     "badge": "Award",
     "icon": "FaTrophy",

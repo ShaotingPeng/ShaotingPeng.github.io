@@ -100,11 +100,11 @@
     }
   ],
   "selectedPublicationIds": [
-    "preprint-self-labeled-preference",
     "preprint-dynamism-trajectory",
+    "preprint-self-labeled-preference",
     "hapticworld",
-    "preprint-bayesian-persuasion",
     "icra2026-tactile-nav",
+    "preprint-bayesian-persuasion",
     "rss2025-uupl",
     "iros2024-rtl",
     "roman2024-tracking",
